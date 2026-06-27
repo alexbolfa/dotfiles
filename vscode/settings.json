@@ -1,0 +1,78 @@
+{
+    "breadcrumbs.enabled": true,
+    "zenMode.restore": true, // restore layout when exiting
+    "zenMode.fullScreen": false, // optional fullscreen
+    "zenMode.hideLineNumbers": false, // always show line numbers
+    "zenMode.centerLayout": false,
+    "editor.formatOnSave": true,
+    "editor.cursorBlinking": "phase",
+    "window.commandCenter": false,
+    "editor.semanticHighlighting.enabled": true,
+    "workbench.editorAssociations": {
+        "*.md": "vscode.markdown.preview.editor",
+    },
+    "workbench.tree.indent": 16,
+    // === 
+    "workbench.activityBar.orientation": "vertical",
+    "workbench.preferredDarkColorTheme": "Catppuccin Macchiato",
+    "workbench.preferredLightColorTheme": "Light+",
+    "workbench.fontAliasing": "auto",
+    "window.zoomLevel": 0.75,
+    "mesonbuild.downloadLanguageServer": true,
+    // "C_Cpp.clang_format_fallbackStyle": "",
+    "mesonbuild.buildFolder": "build",
+    "workbench.layoutControl.enabled": false,
+    "workbench.iconTheme": "material-icon-theme",
+    "errorLens.excludeBySource": [
+        "Pylint(C0303:trailing-whitespace)",
+        "Pylint(C0115:missing-class-docstring)",
+        "Pylint(C0116:missing-function-docstring)",
+        "Pylint(C0114:missing-module-docstring)"
+    ],
+    "editor.formatOnSaveMode": "modificationsIfAvailable",
+    "editor.fontFamily": "'JetBrains Mono'",
+    "editor.lineNumbers": "relative",
+    "extensions.experimental.affinity": {
+        "asvetliakov.vscode-neovim": 1
+    },
+    "claudeCode.preferredLocation": "panel",
+    "explorer.confirmPasteNative": false,
+    "claudeCode.useTerminal": true,
+    "chat.disableAIFeatures": true,
+    "markdown.preview.doubleClickToSwitchToEditor": false,
+    "[c]": {
+        "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd"
+    },
+    "debug.allowBreakpointsEverywhere": true,
+    "workbench.editor.editorActionsLocation": "hidden",
+    "workbench.editor.tabActionUnpinVisibility": false,
+    "terminal.integrated.commandsToSkipShell": [
+        "workbench.action.focusFirstEditorGroup",
+        "workbench.action.focusSecondEditorGroup"
+    ],
+    // this is a patch
+    "terminal.integrated.enableKittyKeyboardProtocol": false,
+    "editor.cursorSmoothCaretAnimation": "on",
+    "git.confirmSync": false,
+    "security.workspace.trust.untrustedFiles": "open",
+    "claudeCode.allowDangerouslySkipPermissions": true,
+    "window.customTitleBarVisibility": "windowed",
+    "workbench.activityBar.location": "bottom",
+    "terminal.integrated.enableVisualBell": true,
+    "diffEditor.ignoreTrimWhitespace": false,
+    "scm.compactFolders": false,
+    "window.nativeTabs": true,
+    "extensions.allowOpenInModalEditor": true,
+    "workbench.colorTheme": "Catppuccin Frappé",
+    "jupyter.askForKernelRestart": false,
+    "workbench.statusBar.visible": false,
+    "haskell.manageHLS": "PATH",
+    "jupyter.widgetScriptSources": [
+        "jsdelivr.com",
+        "unpkg.com"
+    ],
+    "editor.fontSize": 15,
+    "editor.fontLigatures": false,
+    "editor.minimap.enabled": false,
+    "git.blame.editorDecoration.enabled": false,
+}
