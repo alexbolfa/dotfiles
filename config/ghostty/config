@@ -2,5 +2,7 @@ keybind = ctrl+alt+arrow_left=goto_split:left
 keybind = ctrl+alt+arrow_right=goto_split:right
 keybind = ctrl+alt+arrow_up=goto_split:up
 keybind = ctrl+alt+arrow_down=goto_split:down
-keybind = ctrl+slash=text:\x1f
+keybind = super+w=text:\x1b[119;9u
+keybind = super+slash=text:\x1b[47;9u
+keybind = super+j=text:\x1b[106;9u
 keybind = shift+enter=text:\x1b[13;2u

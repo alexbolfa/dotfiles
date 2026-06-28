@@ -24,6 +24,12 @@ end
 map("n", "<leader>bd", function()
   Snacks.bufdelete()
 end, { desc = "Delete Buffer" })
+map("n", "<D-w>", function()
+  Snacks.bufdelete()
+end, { desc = "Delete Buffer" })
+map("n", "\27[119;9u", function()
+  Snacks.bufdelete()
+end, { desc = "Delete Buffer" })
 
 map("n", "<leader>fT", function()
   Snacks.terminal()
@@ -31,6 +37,8 @@ end, { desc = "Terminal (cwd)" })
 map("n", "<leader>ft", terminal_root, { desc = "Terminal (Root Dir)" })
 map({ "n", "t" }, "<C-/>", focus_terminal_root, { desc = "Terminal (Root Dir)" })
 map({ "n", "t" }, "<C-_>", focus_terminal_root, { desc = "which_key_ignore" })
+map({ "n", "t" }, "<D-j>", focus_terminal_root, { desc = "Terminal (Root Dir)" })
+map({ "n", "t" }, "\27[106;9u", focus_terminal_root, { desc = "Terminal (Root Dir)" })
 
 local function send_shift_enter_to_terminal()
   local channel = vim.b.terminal_job_id
@@ -90,6 +98,10 @@ end
 
 map("n", "<leader>cc", toggle_comment, { desc = "Toggle Comment" })
 map("x", "<leader>cc", "gc", { desc = "Toggle Comment", remap = true })
+map("n", "<D-/>", toggle_comment, { desc = "Toggle Comment" })
+map("n", "\27[47;9u", toggle_comment, { desc = "Toggle Comment" })
+map("x", "<D-/>", "gc", { desc = "Toggle Comment", remap = true })
+map("x", "\27[47;9u", "gc", { desc = "Toggle Comment", remap = true })
 
 local function copy_mouse_selection_to_clipboard()
   local unnamed = vim.fn.getreg('"')
